@@ -29,7 +29,7 @@ import {
 
 // Dashboards
 const dashboards = [
-  { id: "operations", name: "Operations", icon: LayoutDashboard },
+  { id: "operations", name: "Operation", icon: LayoutDashboard },
   { id: "field", name: "Field Technician", icon: Wrench },
   { id: "retail", name: "Retail Associate", icon: Store },
 ];
